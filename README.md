@@ -90,5 +90,3 @@ This project is licensed under the MIT License - see the [LICENSE](https://www.g
 **Mischief Managed.**
 
 ---
-
-### Would you like me to write the code for the `ACCIO` (GET) or `GEMINIO` (SET) functions in a specific language like Python, Go, or C++?
